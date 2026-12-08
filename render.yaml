@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: alibi-server
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: AI_PROVIDER
+        value: gemini
+      - key: AI_MODEL
+        value: gemini-1.5-flash-latest
+      - key: AI_API_KEY
+        sync: false

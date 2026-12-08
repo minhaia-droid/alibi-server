@@ -1,0 +1,9 @@
+{
+  "name": "alibi-server",
+  "version": "0.1.0",
+  "description": "Servidor multiplayer do Alibi (salas, canais privados, Diretor de IA)",
+  "main": "server.js",
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "ws": "^8.18.0" }
+}
